@@ -88,6 +88,6 @@ section was never in the prompt, so no wording change could fix them.
 | Q24: Supplementary exam fee and conditions | EXAM-3.10, EXAM-3.11 | EXAM-3.11 missing; incomplete (0/3) | EXAM-3.10 retrieved, EXAM-3.11 still missing; gives Rs 3,000 non-refundable fee but not "subject to change" (2/3) | Partly fixed |
 | Q34: Part payment or pro-rata hostel refund? | HOSTEL-2.4 | Not retrieved; refused (0/3) | Retrieved; correct answer, source, quote (3/3) | Fixed |
 
-**Recommendation:** run the dashboard with `top_k = 5`.
+**Recommendation:** run the dashboard with top=5.
 
 **Limitation:** Q24 is still incomplete because EXAM-3.11 is not retrieved.
