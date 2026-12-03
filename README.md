@@ -75,3 +75,19 @@ Answers are produced by ChatGPT manually. The page does not call a model. If the
 ## Notes
 - No personal data or API keys are stored in this repo.
 - Policy sources and collection dates are in `DOCS/README.md`.
+
+## Milestone 3: Retrieval Update
+
+The prompt (v5) is unchanged from Milestone 2. The only change is that retrieval now returns
+**5 sections instead of 3**. Three questions failed in every prompt version because the needed
+section was never in the prompt, so no wording change could fix them.
+
+| Question | Needed section | v5, 3 sections | v5, 5 sections | Result |
+|---|---|---|---|---|
+| Q13: How long are end-term exams? | EXAM-2.7 | Not retrieved; refused (0/3) | Retrieved; correct answer, source, quote (3/3) | Fixed |
+| Q24: Supplementary exam fee and conditions | EXAM-3.10, EXAM-3.11 | EXAM-3.11 missing; incomplete (0/3) | EXAM-3.10 retrieved, EXAM-3.11 still missing; gives Rs 3,000 non-refundable fee but not "subject to change" (2/3) | Partly fixed |
+| Q34: Part payment or pro-rata hostel refund? | HOSTEL-2.4 | Not retrieved; refused (0/3) | Retrieved; correct answer, source, quote (3/3) | Fixed |
+
+**Recommendation:** run the dashboard with `top_k = 5`.
+
+**Limitation:** Q24 is still incomplete because EXAM-3.11 is not retrieved.
