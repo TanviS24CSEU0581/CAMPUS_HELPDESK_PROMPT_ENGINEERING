@@ -13,4 +13,4 @@ Prompt versions for the Campus Helpdesk Assistant. Each file has two placeholder
 
 Google spreadsheet link: https://docs.google.com/spreadsheets/d/19rb1k9obFQd_kRgx7Q7cDBkdsJqFZg8vQN9JBFwTyb8/edit?usp=sharing
 
-
+The files ready_v1.csv, ready_v2.csv, and so on contain the relevant policy sections retrieved from policy.txt. Each question has its own corresponding prompt, generated using the retrieved sections, to ensure that the response is based on the relevant policy information.
